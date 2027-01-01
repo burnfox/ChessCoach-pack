@@ -1,11 +1,11 @@
 {
-  "schema": 3,
-  "version": 1,
+  "version": 4,
   "files": [
     {
       "id": "glossary.json",
       "name": "glossary.json",
       "bytes": 9359
     }
-  ]
+  ],
+  "schema": 3
 }

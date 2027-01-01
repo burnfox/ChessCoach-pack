@@ -1,21 +1,46 @@
 {
+  "version": 11,
   "schema": 3,
   "files": [
     {
-      "id": "glossary.json",
       "bytes": 10212,
+      "id": "glossary.json",
       "name": "glossary.json"
     },
     {
+      "bytes": 70695,
       "id": "puzzles-01.csv.gz",
-      "bytes": 120563,
       "name": "puzzles-01.csv.gz"
     },
     {
+      "bytes": 69534,
       "id": "puzzles-02.csv.gz",
-      "bytes": 131526,
       "name": "puzzles-02.csv.gz"
+    },
+    {
+      "bytes": 72308,
+      "id": "puzzles-03.csv.gz",
+      "name": "puzzles-03.csv.gz"
+    },
+    {
+      "bytes": 73520,
+      "id": "puzzles-04.csv.gz",
+      "name": "puzzles-04.csv.gz"
+    },
+    {
+      "bytes": 69894,
+      "id": "puzzles-05.csv.gz",
+      "name": "puzzles-05.csv.gz"
+    },
+    {
+      "bytes": 73145,
+      "id": "puzzles-06.csv.gz",
+      "name": "puzzles-06.csv.gz"
+    },
+    {
+      "bytes": 81962,
+      "id": "puzzles-07.csv.gz",
+      "name": "puzzles-07.csv.gz"
     }
-  ],
-  "version": 10
+  ]
 }
